@@ -1,6 +1,6 @@
 # Cola diaria de noticias y titularidad
 
-Generada: 14/12/26, 8:43
+Generada: 15/12/26, 5:57
 Datos Fantasy: 19/8/26, 13:39
 
 Uso: esta es la lista corta que ChatGPT/Codex debe verificar en internet antes de cerrar pujas fuertes o el once. El radar solo aconseja; Ramon ejecuta todo manualmente.
