@@ -1,6 +1,6 @@
 # Informe Inteligente Ligas Fantasy
 
-Generado: 30/12/26, 21:44
+Generado: 31/12/26, 2:39
 Datos API: 19/8/26, 13:39
 Semana actual: 1
 
