@@ -542,7 +542,7 @@ Separa claramente Los Primacos, Fantasmas League y Los Mastuerzos.
 
 # Cola diaria de noticias y titularidad
 
-Generada: 1/1/27, 0:27
+Generada: 1/1/27, 7:37
 Datos Fantasy: 19/8/26, 13:39
 
 Uso: esta es la lista corta que ChatGPT/Codex debe verificar en internet antes de cerrar pujas fuertes o el once. El radar solo aconseja; Ramon ejecuta todo manualmente.
@@ -683,7 +683,7 @@ Usa esta cola. Busca en internet noticias recientes, onces probables, rol previs
 
 # Informe Inteligente Ligas Fantasy
 
-Generado: 1/1/27, 0:27
+Generado: 1/1/27, 7:37
 Datos API: 19/8/26, 13:39
 Semana actual: 1
 
